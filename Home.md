@@ -7,4 +7,19 @@ Pointless Button is a service for creating pointless buttons, switches, toggles 
     + Pointless API
     + Pointless Website
     + Pointless App
-2.
+2. Fundamental Flow
+    + An event is sent from an Origin to the API server
+    + The API Server receives the event
+    + The event is verified by the API Server
+    + The event is passed to the Event Handler
+        + The Event Handler fetches the Event Target
+        + If the Event Target doesn't exist
+            + Send to Logging manager
+            + Return error to Origin
+        + If the Event Target does exist
+            + Match Run through Event Target conditions
+            + Trigger result
+            + If Event Target allows for feedback
+                + Compose Feedback Object with available feedback
+            + Else send Basic Feedback Object of Event Target
+        
