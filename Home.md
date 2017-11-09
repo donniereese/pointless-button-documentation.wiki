@@ -21,5 +21,5 @@ Pointless Button is a service for creating pointless buttons, switches, toggles 
             + Trigger result
             + If Event Target allows for feedback
                 + Compose Feedback Object with available feedback
-            + Else send Basic Feedback Object of Event Target
+            + Else send Basic Feedback Object with Resulting State of Event Target
         
